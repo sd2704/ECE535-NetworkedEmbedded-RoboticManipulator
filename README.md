@@ -30,8 +30,11 @@ flowchart LR
 ```
 
 ## Hardware / Software Requirements
-**Hardware:** NVIDIA RTX GPU with at least 16GB VRAM
-**Software:** Ubuntu 22.04, Gazebo, Python
+**Hardware:** 
+- **Model inference:** NVIDIA GPU via Google Colab (T4, 16 GB). The compressed model must run within a 16 GB GPU memory budget.
+- **Simulation:** Laptop with Ubuntu 22.04 (via WSL2)
+Simulation: Laptop with Ubuntu 22.04 (via WSL2)
+**Software:** Ubuntu 22.04, ROS 2 Humble, Gazebo, Python, PyTorch, Hugging Face Transformers, bitsandbytes (quantization)
 
 ## Team Responsibilities/Lead Roles
 Sean DiMattio: Gazebo environment, controller integration, model-to-simulator interface
